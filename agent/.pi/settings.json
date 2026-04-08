@@ -1,0 +1,19 @@
+{
+  "defaultThinkingLevel": "medium",
+  "compaction": {
+    "enabled": true,
+    "keepRecentTokens": 20000,
+    "reserveTokens": 12288
+  },
+  "retry": {
+    "enabled": true,
+    "maxRetries": 5,
+    "baseDelayMs": 1500,
+    "maxDelayMs": 30000
+  },
+  "images": {
+    "blockImages": true
+  },
+  "hideThinkingBlock": true,
+  "quietStartup": true
+}
